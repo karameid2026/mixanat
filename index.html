@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="description" content="ميكسانات — كريب · برجر · شاورما. المنيو كامل بالأسعار، واطلب على واتساب في خطوتين.">
+<title>ميكسانات — كريب · برجر · شاورما</title>
+<link rel="icon" href="assets/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+  <header class="bar">
+    <a class="brand" href="#home" aria-label="ميكسانات — الرئيسية">
+      <img src="assets/logo.png" alt="ميكسانات" width="691" height="346">
+    </a>
+    <a class="bar-call" id="barCall" href="tel:+201034807742" aria-label="اتصل بالمطعم">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+    </a>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= الرئيسية ================= -->
+    <section class="view" id="view-home">
+      <div class="hero">
+        <img class="hero-logo" src="assets/logo.png" alt="ميكسانات" width="691" height="346">
+        <p class="hero-tag">كريب · برجر · شاورما</p>
+        <p class="hero-sub">اختار من المنيو، ابعت طلبك على واتساب، والمطعم يأكد معاك ويجهّزه.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#menu">اطلب دلوقتي</a>
+          <a class="btn btn-outline" href="#cart">السلة <span class="pill" data-cart-count>0</span></a>
+        </div>
+        <p class="hero-note">من غير تسجيل، ومن غير دفع أونلاين.</p>
+      </div>
+
+      <div class="quick" id="quick"></div>
+
+      <section class="block">
+        <div class="block-head">
+          <h2>أقسام المنيو</h2>
+          <a class="link" href="#menu">المنيو كامل</a>
+        </div>
+        <div class="cats" id="homeCats"></div>
+      </section>
+
+      <section class="block">
+        <div class="block-head"><h2>ازاي تطلب</h2></div>
+        <ol class="steps">
+          <li><b>1</b><span>اختار الأصناف من المنيو وحطها في السلة.</span></li>
+          <li><b>2</b><span>اكتب اسمك ورقمك، واختار توصيل ولا استلام.</span></li>
+          <li><b>3</b><span>دوس «اطلب على واتساب» — الرسالة بتوصل للمطعم جاهزة بالأصناف والإجمالي.</span></li>
+        </ol>
+      </section>
+    </section>
+
+    <!-- ================= المنيو ================= -->
+    <section class="view" id="view-menu" hidden>
+      <div class="menu-top">
+        <h1 class="view-title">المنيو</h1>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+          <input id="q" type="search" placeholder="دوّر على صنف… كريب، برجر، نوتيلا" autocomplete="off" enterkeyhint="search">
+        </label>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="menu-body" id="menuBody"></div>
+    </section>
+
+    <!-- ================= السلة ================= -->
+    <section class="view" id="view-cart" hidden>
+      <h1 class="view-title">السلة</h1>
+      <div id="cartBody"></div>
+    </section>
+
+    <!-- ================= تواصل ================= -->
+    <section class="view" id="view-contact" hidden>
+      <h1 class="view-title">تواصل معانا</h1>
+      <div id="contactBody"></div>
+    </section>
+
+  </main>
+
+  <a class="mini-cart" id="miniCart" href="#cart" hidden>
+    <span class="mini-cart-txt"><b data-cart-count>0</b> أصناف · <b data-cart-total>0 ج.م</b></span>
+    <span class="mini-cart-go">اعرض السلة</span>
+  </a>
+
+  <nav class="tabs" aria-label="تنقل">
+    <a href="#home" data-tab="home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
+      <span>الرئيسية</span>
+    </a>
+    <a href="#menu" data-tab="menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14M5 9h14M5 14h9M5 19h6"/></svg>
+      <span>المنيو</span>
+    </a>
+    <a href="#cart" data-tab="cart">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8h13l-.9 10.6a2 2 0 0 1-2 1.9H8.4a2 2 0 0 1-2-1.9z"/><path d="M9.2 8V6.6a2.8 2.8 0 0 1 5.6 0V8"/></svg>
+      <span>السلة</span>
+      <b class="badge" data-cart-count hidden>0</b>
+    </a>
+    <a href="#contact" data-tab="contact">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.5h15a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-6.4l-3.6 3.2v-3.2H4.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1z"/></svg>
+      <span>تواصل</span>
+    </a>
+  </nav>
+</div>
+
+<div class="sheet-wrap" id="sheet" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-grip"></div>
+    <h2 id="sheetTitle">رسالة الطلب</h2>
+    <p class="sheet-hint">راجع الرسالة وبعدين دوس «افتح واتساب». لو مش فتح، انسخها وابعتها بنفسك.</p>
+    <pre class="wa-msg" id="waMsg"></pre>
+    <a class="btn btn-primary btn-block" id="waOpen" target="_blank" rel="noopener">افتح واتساب</a>
+    <a class="btn btn-outline btn-block" id="waOpen2" target="_blank" rel="noopener">ابعت على الرقم التاني</a>
+    <button class="btn btn-quiet btn-block" id="waCopy" type="button">انسخ الرسالة</button>
+    <button class="btn btn-quiet btn-block" type="button" data-close>رجوع</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
